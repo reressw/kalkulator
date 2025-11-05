@@ -1,0 +1,25 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title> kalkulator </title>
+    </head>
+    <body>
+        <input type="text" name="bilangan1" value="" placeholder="masukan bil 1" />
+        <input type="text" name="bilangan2" value="" placeholder="masukan bil 2" />
+        <button onclick="kali()">x</button>
+        <button type="submit">+</button>
+        <button type="submit">-</button>
+        <button type="submit">/</button>
+         <input type="text" name="hasil" id="hasil" value="" placeholder="hasil" />
+         <script type="text/javascript" charset="utf-8">
+             function kali(){
+                 let bilangan1 = document.getElementById("bilangan1"). value;
+                 let bilangan2 = document.getElementById("bilangan2"). value;
+                 let hasil = document.getElementById("hasil");
+                 let hasil_tambah = bilangan1 * bilangan2;
+                 hasil.value = hasil_tambah;
+             }
+         </script>
+         
+    </body>
+</html>
